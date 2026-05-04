@@ -11,3 +11,13 @@ __pycache__/
 # Virtual environments
 venv/
 .env
+
+# Spark
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Temp exploration files
+project_doc.txt
+team_doc.txt
+explore_data.py
