@@ -60,14 +60,16 @@ We trained 3 models using **PySpark MLlib**:
 
 # 📈 Results & Evaluation
 
-**Winner: Gradient Boosted Trees (GBT)**
-- We optimized GBT using Cross-Validation (`maxDepth`, `maxIter`).
-- Models that included the *current market value* drastically outperformed those relying only on pitch stats.
+**Winner: Gradient Boosted Trees (Tuned)**
+- **Test R²:** 0.8924 (Explains ~89% of variance)
+- **Test RMSE:** 0.5226
+- Models that included the *current market value* drastically outperformed those relying only on pitch stats (R² jumped from 0.59 to 0.89).
 
 **Key Drivers (Feature Importance):**
-1. Current Market Value
-2. Age (Peak prime: 22-27)
-3. Total Minutes Played
+1. Current Market Value (69.4%)
+2. Age (11.7%)
+3. League Prestige (8.1%)
+4. Total Minutes Played (3.0%)
 
 ---
 
