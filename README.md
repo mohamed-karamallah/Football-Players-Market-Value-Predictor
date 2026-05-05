@@ -4,13 +4,6 @@
 ## Project Overview
 This project builds a predictive model for estimating a football player's market value for the following season based on their current-season performance statistics. It uses the [Football Data from Transfermarkt](https://www.kaggle.com/datasets/davidcariboo/player-scores) dataset from Kaggle.
 
-## Team 22 Members & Responsibilities
-| Member | Phase | Scope |
-|--------|-------|-------|
-| **Mahmoud Attia** | Phase 1 | Dataset Download, EDA, Data Dictionary, Repo Setup |
-| **Mohamed Ashraf** | Phase 2 | Data Cleaning, PySpark Setup, Feature Engineering |
-| **Ahmed Sameh** | Phase 3 | Model Building & Tuning (Linear Regression, Random Forest, GBT) |
-| **Mohamed Reda** | Phase 4 | Evaluation, Visualization, Final Report & Slides |
 
 ## Project Structure
 ```
