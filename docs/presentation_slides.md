@@ -61,9 +61,9 @@ We trained 3 models using **PySpark MLlib**:
 # 📈 Results & Evaluation
 
 **Winner: Gradient Boosted Trees (Tuned)**
-- **Test R²:** 0.8924 (Explains ~89% of variance)
-- **Test RMSE:** 0.5226
-- Models that included the *current market value* drastically outperformed those relying only on pitch stats (R² jumped from 0.59 to 0.89).
+- **Model B (With Current Value):** Test R² = 0.8924 | Test RMSE = 0.5226
+- **Model A (No Current Value):** Test R² = 0.5945 | Test RMSE = 1.0148
+- **Takeaway:** Pitch stats alone (Model A) explain ~60% of future value, but adding the *current market value* (Model B) drastically improves predictions to ~89%.
 
 **Key Drivers (Feature Importance):**
 1. Current Market Value (69.4%)

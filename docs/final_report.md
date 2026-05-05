@@ -31,7 +31,8 @@ The best-performing model (GBT) was tuned using a `CrossValidator` over paramete
 
 ## 5. Evaluation & Results (Phase 4)
 - **Best Model:** Gradient Boosted Trees (Tuned), incorporating current market value (Model B).
-- **Performance Metrics:** The tuned GBT model achieved an exceptionally strong **Test R² of 0.8924** and a **Test RMSE of 0.5226**, meaning it can explain ~89% of the variance in a player's future market value.
+- **Performance Metrics (Model B):** The tuned GBT model achieved an exceptionally strong **Test R² of 0.8924** and a **Test RMSE of 0.5226**, meaning it can explain ~89% of the variance in a player's future market value.
+- **Performance Metrics (Model A - No Market Value):** To prove the impact of pitch performance alone, we trained "Model A" which excluded the player's current market value. The GBT Model A still achieved a solid **Test R² of 0.5945** and **Test RMSE of 1.0148**, proving that performance metrics and age alone can explain almost 60% of a player's future value.
 - **Error Analysis:** The models heavily utilized `current_market_value` (69.4% importance), `age_at_season` (11.7%), and `league_index` (8.1%) as primary drivers for prediction.
 - **Visualizations:** (Refer to the `docs/figures/` directory for visual breakdown of Model Comparison, Predicted vs Actuals, Error Distributions, and Feature Importances).
 
